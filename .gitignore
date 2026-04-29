@@ -8,3 +8,4 @@ __pycache__
 cryotrace.db
 .venv
 .env
+.env
